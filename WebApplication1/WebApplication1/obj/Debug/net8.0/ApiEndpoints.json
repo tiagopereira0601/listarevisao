@@ -1,0 +1,28 @@
+[
+  {
+    "ContainingType": "CartasPapaiNoelAPI.Controllers.CartasController",
+    "Method": "EnviarCarta",
+    "RelativePath": "api/Cartas",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "carta",
+        "Type": "CartasPapaiNoelAPI.Models.CartaModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CartasPapaiNoelAPI.Controllers.CartasController",
+    "Method": "ListarCartas",
+    "RelativePath": "api/Cartas",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]
